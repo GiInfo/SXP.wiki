@@ -3,6 +3,7 @@ This is the wiki of the project **ContractSXP**.
 If you need more details, please refer to the SXP wiki: [https://pja35.github.io/SXP/wiki/](https://pja35.github.io/SXP/wiki/) or the code wiki: [https://github.com/pja35/SXP/wiki/.](https://github.com/pja35/SXP/wiki/.)
 
 * [Installation](https://github.com/GiInfo/SXP/wiki/Installation)
+* User Manual
 * The project and what we did:
 
    * Definition of a Contract
