@@ -5,7 +5,7 @@ If you need more details, please refer to the SXP wiki: [https://pja35.github.io
 * Installation
 * The project
    * Definition of a Contract
-   * Multi-user chat and Contract chat 
+   * [Multi-user chat and Contract chat](https://github.com/GiInfo/SXP/wiki/Multi-user-chat-and-Contract-chat)
 * What we did
     * Reformulating Contract
     * upgrading Message Entity and creation of multi-user chats
