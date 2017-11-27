@@ -15,7 +15,7 @@
 
 ## Clone SXP
 
-    git clone https://github.com/pja35/SXP.git  
+    git clone https://github.com/GiInfo/SXP  
 
 ## Install compiler tools
 
