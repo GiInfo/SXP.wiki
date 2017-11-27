@@ -17,4 +17,7 @@ Another change was to go from a simple receiver champs to a receivers array. Bec
  
 By going so we should be able, in the future, to have a read-receipt in the style of facebook/WhatsApp on a n-users chat as well. We only need to implement a read on the uuid of each message sent. 
 
-Because now we have to get more information to be able to send the messages, we created a new method called **findAllById** that will find all Objects given a array of IDs. This can be useful for other areas of the future of the projet as well. 
+And because now we have an uuid for each chat the logics on the frontend were simplified. We no longer need to check who is the sender/receiver we only need to group messages around an id. 
+
+We created, as well, a new function called **findAllById**. This function is awfully like **findOneById** but instead of finding only one it will find all given an array of ids. We created this to retrieve all the user's information in the array of receivers. This can be useful for other areas of the future of the projet as well. 
+
