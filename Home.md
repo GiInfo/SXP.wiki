@@ -7,3 +7,4 @@ If you need more details, please refer to the SXP wiki: [https://pja35.github.io
    * Definition of a Contract
    * [Multi-user chat and Contract chat](https://github.com/GiInfo/SXP/wiki/Multi-user-chat-and-Contract-chat)
    * Making users aware of the state of a contract
+   * Small contributions here and there
