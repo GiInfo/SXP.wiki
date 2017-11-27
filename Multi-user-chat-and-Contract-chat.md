@@ -21,3 +21,7 @@ And because now we have an uuid for each chat the logics on the frontend were si
 
 We created, as well, a new function called **findAllById**. This function is awfully like **findOneById** but instead of finding only one it will find all given an array of ids. We created this to retrieve all the user's information in the array of receivers. This can be useful for other areas of the future of the projet as well. 
 
+
+# What can still be done
+
+As mentioned a functionality that is missing is the read-receipt/notifications. This can be easily done as we explained above.
