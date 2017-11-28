@@ -7,6 +7,6 @@ For the future it would be nice, as we said before, to have notifications and re
 
 The content should be reviewed by an expert in rights.
 
-## Miscellanious
+## Miscellaneous
 
-The PDF version should integrate the signatures once the different parties has signed.
+The PDF version should integrate the signatures once the different parties have signed.
