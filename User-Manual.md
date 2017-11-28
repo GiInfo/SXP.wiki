@@ -18,11 +18,11 @@ This gives the user a status for each individual contract at a glance without th
 # Specific contract viewing
 
 Once you have clicked on the overview, you access to a page displaying all the informations about the contract, that is to say :
-    - its name
-    - the parties involved
-    - the exchanges defined
-    - the implementing modalities
-    - the termination modalities
+*     - its name
+*     - the parties involved
+*     - the exchanges defined
+*     - the implementing modalities
+*     - the termination modalities
 By clicking on the accept/decline buttons at the end of the page, you can inform the other parties that you accept or decline the contract.
 You can modify the contract with the buttons modify at the end of the page or with the edit buttons at the right top of the page.
 You can also get PDF version of the contract with the download button at the end of the page.
@@ -67,6 +67,7 @@ The exchanges have multiple fields available :
 - when : the expected date of the exchange
 - how : the exchange mode wich can be electronically, delivery or in person
 - details : any necessary informations about this specific exchange
+
 The "from", "what" and "to" fields have a research function. "From" and "to" fields research among the parties, and "what" field among the items of the "from" user.
 The "from" and "to" fields have to be filled like the parties with the <username> - <userid> format. In the same way, the items has the <itemname> - <itemid> format.
 You can delete any existing exchanges via the appropriate button, and add a new one.
