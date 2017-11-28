@@ -11,5 +11,5 @@ If you need more details, please refer to the SXP wiki: [https://pja35.github.io
    * [Making users aware of the status of a contract](https://github.com/GiInfo/SXP/wiki/Making-users-aware-of-the-status-of-a-contract)
    * [Small contributions here and there](https://github.com/GiInfo/SXP/wiki/Small-contributions-here-and-there)
 
-* What else can be done
+* [What else can be done](https://github.com/GiInfo/SXP/wiki/What-else-can-be-done)
 * Current bugs 
