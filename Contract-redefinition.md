@@ -1,6 +1,6 @@
 # Contract parameters
 
-We had the following parameters in the java class 
+We have added the following parameters in the java class 
 - implementing (string array)
 - termination (string array)
 - exchanges (string array)
