@@ -59,7 +59,7 @@ On the edition page, you can change the contract name, the parties involved, the
 
 The contract name is displayed and alterable directly in a text field.
 
-The parties are listed with their name and ID. Next to each parties, a delete button allow to delete it. Below the list of the existing parties, a text field with an add button allow to add a party to the list. You must write something like <username> - <userid>. The field has a research function that displays the users which correspond to what you wrote with the <username> - <userid> format.
+The parties are listed with their name and ID. Next to each parties, a delete button allow to delete it. Below the list of the existing parties, a text field with an add button allow to add a party to the list. You must write something like [username] - [userid]. The field has a research function that displays the users which correspond to what you wrote with the [username] - [userid] format.
 
 The exchanges have multiple fields available :
 - from : the user who has to give an item
