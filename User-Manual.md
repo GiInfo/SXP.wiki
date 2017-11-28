@@ -15,7 +15,7 @@ The gray colour will be used for the signing and resolving status which are diff
 
 This gives the user a status for each individual contract at a glance without the need to open one and check it.
 
-# Viewing a specific contract
+# Specific contract viewing
 
 Once you have clicked on the overview, you access to a page displaying all the informations about the contract, that is to say :
     - its name
@@ -52,7 +52,7 @@ Before we had the ability to exchange messages with one user at the time. We upg
 
 ![](https://image.ibb.co/dcZsL6/Screen_Shot_2017_11_28_at_6_13_32_PM.png)
 
-# Edition of the contract
+# Contract edition
 
 On the edition page, you can change the contract name, the parties involved, the exchanges defined, the implementing modalities and the termination modalities. For each one, the existing is displayed and a field allow you to add a new clause.
 
@@ -77,6 +77,6 @@ To add a new modality, you have to fill in the text field and click on the add b
 
 Finally, you can validate all your modifications with the submit button at the end of the page. Be careful, if any of the contract field is empty, the validation won't work and an error message will appear below the involved fields.
 
-# Creation of a contract
+# Contract creation
 
 The creation page is exactly the same as the edition page unless there is no existing name, parties and exchanges clauses. The implementing and termination modalities contain default clauses.
