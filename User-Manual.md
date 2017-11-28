@@ -1,7 +1,7 @@
 # Introduction
 
 Connect to your account and then click on Contract on the side menu.
-A overview of all the contract in which you are a party is displayed. You can see for each contract its name, its status and ? . A research bar is available at the top of the page to sort and display the contracts according to their name.
+A overview of all the contract in which you are a party is displayed. You can see for each contract its name, its status, the parties, and the parties wishes. A research bar is available at the top of the page to sort and display the contracts according to their name.
 You can add a contract thanks to the New button at the right top of the page.
 You can see an existing contract by clicking on its overview.
 
@@ -70,7 +70,7 @@ The exchanges have multiple fields available :
 - details : any necessary informations about this specific exchange
 
 The "from", "what" and "to" fields have a research function. "From" and "to" fields research among the parties, and "what" field among the items of the "from" user.
-The "from" and "to" fields have to be filled like the parties with the <username> - <userid> format. In the same way, the items has the <itemname> - <itemid> format.
+The "from" and "to" fields have to be filled like the parties with the [username] - [userid] format. In the same way, the items has the [itemname] - [itemid] format.
 You can delete any existing exchanges via the appropriate button, and add a new one.
 You can add a new exchange by filling in the different fields, but the adding won't work if the "from", "what", "to" and "how" fields are not appropriate. The "from" and "to" fields have to belong to the parties and have the appropriate format. The "what" field has to belong to the items of the "from" user and have the appropriate format. An exchange mode has to be selected for the "how" field.
 
