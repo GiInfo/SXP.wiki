@@ -1,6 +1,17 @@
 
 
-#What we had
+#  What we had
+
+The previous version of Sxp allowed to create a contract but this was not complete, the user could therefore have the possibility to add parties to the contract and defenie between each party a clausse.
+
+#  What we did
+
+In the first moment we have tried to choose an adequate design that will represent all the useful information of a contract.
+
+We have made it easier for the user to predefinish certaint modality, which he can modify or delete as he wishes.
+
+
+
 
 
 
@@ -26,3 +37,5 @@ We added the delete and update functions for the new parameters : implementing a
 We added multiple functions to make implementing and termination modalities alterable.
 
 We wrote some default modalities in the addContract controller, and exchange modes in the editContract and addContract controllers.
+
+#  What can still be done
