@@ -10,14 +10,7 @@ In the first moment we have tried to choose an adequate design that will represe
 
 We have made it easier for the user to predefinish certaint modality, which he can modify or delete as he wishes.
 
-
-
-
-
-
-# Contract parameters
-
-We have added the following parameters in the java class 
+We have added the following parameters in the ContratEnity class 
 - implementing (string array)
 - termination (string array)
 - exchanges (string array)
@@ -39,3 +32,6 @@ We added multiple functions to make implementing and termination modalities alte
 We wrote some default modalities in the addContract controller, and exchange modes in the editContract and addContract controllers.
 
 #  What can still be done
+
+Some things are improved.
+we used an Array String for the exchange slab, which is not practical because we cut the fields with "#" each time, so a data structure that is adequate for the exchange cliff would be needed.
