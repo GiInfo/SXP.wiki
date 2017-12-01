@@ -6,7 +6,7 @@ The previous version of Sxp allowed to create a contract but this was not comple
 
 #  What we did
 
-In the first moment we have tried to choose an adequate design that will represent all the useful information of a contract.
+In the first moment we have tried to choose an adequate design that will represent all the useful information of a contract. we have added some labels to filter displaying of contracts, the user can select category to show, for example, if we click to the "signed contract" all the finalized contracts will be displayed.
 
 We have made it easier for the user to predefinish certaint modality, which he can modify or delete as he wishes.
 
