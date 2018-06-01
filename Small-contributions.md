@@ -6,4 +6,4 @@ When a new user subscribes there was no check if the chosen username was already
 
 * Stay on the same chat page
 
-We 
+we have the possibility to stay on the same page of discussion as well on the private chat as on the contract chat.
