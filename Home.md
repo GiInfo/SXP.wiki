@@ -7,7 +7,7 @@ If you need more details, please refer to the SXP wiki: [https://pja35.github.io
 * The project and what we did:
 
    * [Contract redefinition](https://github.com/GiInfo/SXP/wiki/Contract-redefinition)
-   * [Private and Contract chat](https://github.com/GiInfo/SXP/wiki/Multi-user-chat-and-Contract-chat)
+   * [Private and multi user chat](https://github.com/GiInfo/SXP/wiki/private-and-multi-user-chat)
    * [Making users aware of the status of a contract](https://github.com/GiInfo/SXP/wiki/Making-users-aware-of-the-status-of-a-contract)
    * [Small contributions here and there](https://github.com/GiInfo/SXP/wiki/Small-contributions-here-and-there)
 
