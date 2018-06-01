@@ -5,6 +5,8 @@ a 2-users chat. This can be troublesome if we are trying to agree on a n-user co
 
 # What we did
 
+# Private Chat
+
 We created the possibility for users to create a n-users chat where everyone can talk and discuss without the need
 to have individually chats to convey general information.
 
