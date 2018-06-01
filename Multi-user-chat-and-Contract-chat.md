@@ -3,9 +3,12 @@
 The users had the opportunity to exchange messages in the current version of SXP. But this was limited to
 a 2-users chat. This can be troublesome if we are trying to agree on a n-user contract, we would have to chat individually with each one of the parties. 
 
-# What we did
+# Private and Contrat chat
 
 * Private Chat
+In the previous version of SXP, it is possible for users to create a 2-users chat where everyone can talk and discuss This version is been kept.
+
+* Contrat Chat
 
 We created the possibility for users to create a n-users chat where everyone can talk and discuss without the need
 to have individually chats to convey general information.
