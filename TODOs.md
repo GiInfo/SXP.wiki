@@ -1,3 +1,3 @@
-# To contract redefinition
+# To contract redefinition / Contract chat
 
-Some things are improved. we used an Array String for the exchange slab, which is not practical because we cut the fields with "#" each time, so a data structure that is adequate for the exchange cliff would be needed.
+The status of a contract is visible from the Contract menu, one possibility is to add the same information to the Contract chat, either by a header or my a message sent to the chat every time someone changes the Status of a Contract.
