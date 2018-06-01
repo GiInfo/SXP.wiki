@@ -6,6 +6,7 @@ a 2-users chat. This can be troublesome if we are trying to agree on a n-user co
 # Private and Contrat chat
 
 * Private Chat
+
 In the previous version of SXP, it is possible for users to create a 2-users chat where everyone can talk and discuss This version is been kept.
 
 * Contrat Chat
@@ -14,6 +15,8 @@ We created the possibility for users to create a n-users chat where everyone can
 to have individually chats to convey general information.
 
 Besides this, we created the possibility for a given user to start a chat related to a given contract. So each contract has its own specific chat common to all users.
+
+* How ?
 
 To achieve this we changed the Message Entity and added an uuid to represent a chat.
 By doing this we upgraded the abstract representation of a message to include a way to represent each conversation whilst maintaining an uuid for each individually message.
